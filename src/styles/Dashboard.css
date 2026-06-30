@@ -1,0 +1,155 @@
+.dashboard {
+  padding: 25px;
+  background: #f8fafc;
+  min-height: 100vh;
+  margin-bottom: 50px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* TITLE */
+.dashboard h1 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* ===== CARDS ===== */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  padding: 25px;
+  border-radius: 16px;
+  color: white;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.pemasukan {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.pengeluaran {
+  background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+.keuntungan {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+/* ===== LAYOUT FILTER + CHART ===== */
+.dashboard-layout {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* kiri */
+.left-panel {
+  width: 300px;
+  flex-shrink: 0;
+  display: flex;
+}
+
+/* kanan */
+.right-panel {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ===== FILTER CARD (FIXED) ===== */
+.filter-card {
+  background: white;
+  padding: 18px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.filter-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-item label {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 4px;
+}
+
+.filter-card input {
+  padding: 9px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.filter-card input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+}
+
+.filter-card button {
+  padding: 10px 16px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.filter-card button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* ===== CHART ===== */
+.chart-container {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .left-panel {
+    width: 100%;
+  }
+}

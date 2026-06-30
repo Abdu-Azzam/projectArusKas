@@ -1,0 +1,101 @@
+.app-container {
+  position: relative;
+}
+
+.menu a.active {
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,0.25),
+    rgba(255,255,255,0.10)
+  );
+
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  color: #fff;
+  font-weight: 700;
+
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.2);
+
+  transform: translateX(5px);
+}
+
+/* Sidebar */
+.menu-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 9999;
+
+  width: 45px;
+  height: 45px;
+
+  border: none;
+  border-radius: 10px;
+  background: #284068;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  transition: 0.3s;
+
+  background: linear-gradient(
+    180deg,
+    #466eca 0%,
+    #284068 100%
+  );
+
+  box-shadow: 8px 0 30px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.sidebar.show {
+  left: 0;
+}
+
+.sidebar h2 {
+  margin-top: 80px;
+  margin-bottom: 30px;
+  color:  #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 0 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.menu a:hover {
+  background: #334155;
+}
+
+/* Konten utama */
+.main-content {
+  padding: 70px 20px 20px 20px;
+  transition: margin-left 0.3s ease;
+}
+
+/* Saat sidebar dibuka */
+.main-content.shift {
+  margin-left: 250px;
+}

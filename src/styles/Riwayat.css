@@ -1,0 +1,173 @@
+.filter-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+
+  margin: 20px 0 30px;
+
+  flex-wrap: wrap;
+}
+
+.filter-container .filter-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-container label {
+  margin-bottom: 6px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #475569;
+}
+
+.filter-container input {
+  width: 180px;
+
+  padding: 10px 12px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+
+  background: white;
+}
+
+.reset-filter {
+  width: auto;
+
+  padding: 10px 18px;
+
+  background: #111827;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.history {
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.history h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.history-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: 0.25s;
+  border-left: 6px solid transparent;
+  margin-bottom: 10px;
+}
+
+.history-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.history-card.pemasukan {
+  border-left-color: #16a34a;
+}
+
+.history-card.pengeluaran {
+  border-left-color: #dc2626;
+}
+
+.date-group {
+  margin-bottom: 25px;
+}
+
+.date-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 10px 0 12px;
+  text-align: left;
+}
+
+/* bikin isi rata kiri lebih rapih */
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.line {
+  font-size: 13px;
+  color: #374151;
+  margin: 0;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #111827;
+}
+
+.date {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.amount {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.history-card.pemasukan .amount {
+  color: #16a34a;
+}
+
+.history-card.pengeluaran .amount {
+  color: #dc2626;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 12px;
+}
+
+button:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+.empty {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 40px;
+}
+

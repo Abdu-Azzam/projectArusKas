@@ -1,0 +1,143 @@
+/* Overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(4px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 2000;
+}
+
+/* Modal */
+.modal-box {
+  width: 500px;
+  max-width: 90vw;
+
+  background: white;
+  border-radius: 20px;
+
+  padding: 25px;
+
+  max-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,.08),
+    0 5px 15px rgba(0,0,0,.05);
+}
+
+.modal-box h2 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+/* List menu */
+.menu-list {
+  max-height: 300px;
+  overflow-y: auto;
+
+  margin-bottom: 15px;
+  padding-right: 5px;
+}
+
+/* Scrollbar */
+.menu-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.menu-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+
+/* Item menu */
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.menu-row span {
+  color: #374151;
+  font-weight: 500;
+}
+
+/* Input */
+.modal-box input {
+  width: 100%;
+  box-sizing: border-box;
+
+  margin-top: 10px;
+  padding: 12px 14px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+
+  background: #f9fafb;
+}
+
+.modal-box input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: white;
+}
+
+/* Tombol Kelola Menu */
+.kelola-menu-btn {
+margin-top: 20px;
+  width: auto;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b
+  );
+
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Tombol Hapus */
+.delete-btn {
+  width: auto;
+  padding: 8px 14px;
+
+  background: #ef4444;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Tombol Tambah */
+.add-menu-btn {
+  margin-top: 12px;
+}
+
+/* Tombol Tutup */
+.close-btn {
+  margin-top: 10px;
+  background: #6b7280;
+}
+
+.close-btn:hover {
+  background: #4b5563;
+}
